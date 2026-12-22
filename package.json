@@ -1,0 +1,62 @@
+{
+  "author": "zarzmra",
+  "bin": {
+    "term-canvas": "./dist/cli.js"
+  },
+  "description": "Zero-dependency 2D/shader engine: Unicode Braille + ANSI TrueColor terminal rasterizer and HTML5 Canvas/WebGL renderer",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsup": "^9.0.0",
+    "typescript": "~5.9.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./shaders": {
+      "import": "./dist/shaders.js",
+      "require": "./dist/shaders.cjs",
+      "types": "./dist/shaders.d.ts"
+    },
+    "./web": {
+      "import": "./dist/web.js",
+      "require": "./dist/web.cjs",
+      "types": "./dist/web.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "playground",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "terminal",
+    "braille",
+    "ansi",
+    "truecolor",
+    "shader",
+    "rasterizer",
+    "webgl",
+    "cli"
+  ],
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "name": "@zarzmra/term-canvas",
+  "scripts": {
+    "banner": "node scripts/banner.mjs",
+    "bench": "node scripts/bench.mjs",
+    "build": "tsup",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "version": "0.1.0"
+}
